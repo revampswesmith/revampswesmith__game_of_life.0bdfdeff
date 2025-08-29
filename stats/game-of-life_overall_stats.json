@@ -1,0 +1,11 @@
+{
+    "benchmark": "game-of-life",
+    "passed_tests": [
+        "testConstructor",
+        "testPutCell"
+    ],
+    "total_tests": 2,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/game-of-life/build/libs/game-of-life-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/game-of-life/stats",
+    "failed": []
+}
